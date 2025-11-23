@@ -1,0 +1,10 @@
+com\example\soap\client\ObjectFactory.class
+com\example\client\LoanEligibilityClient.class
+com\example\client\LoanService.class
+com\example\soap\client\package-info.class
+com\example\soap\client\Acknowledgement.class
+com\example\client\SoapClientConfig.class
+com\example\soap\client\CustomerRequest.class
+com\example\soap\client\LoanEligibilityindicatorService.class
+com\example\soap\client\LoanEligibilityindicator.class
+com\example\client\ClientApplication.class

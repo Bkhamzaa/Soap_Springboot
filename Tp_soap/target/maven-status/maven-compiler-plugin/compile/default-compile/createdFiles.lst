@@ -1,0 +1,12 @@
+com\example\soap\ws\loaneligibility\ObjectFactory.class
+com\example\Endpoint\LoanEligibilityindicatorEndpoint.class
+com\example\soap\ws\loaneligibility\CustomerRequest.class
+com\example\loaneligibility\Acknowledgement.class
+com\example\loaneligibility\CustomerRequest.class
+com\example\loaneligibility\package-info.class
+com\example\loaneligibility\ObjectFactory.class
+com\example\Service\LoanEligibilityService.class
+com\example\soap\ws\loaneligibility\package-info.class
+com\example\Tp_soap\TpSoapApplication.class
+com\example\soap\ws\loaneligibility\Acknowledgement.class
+com\example\Config\SoapWSConfig.class
